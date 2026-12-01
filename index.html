@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Minha IA Pessoal</title>
+<link rel="manifest" href="manifest.json">
+<meta name="theme-color" content="#0d0d0d">
+<meta name="mobile-web-app-capable" content="yes">
+<link rel="icon" href="icon-192.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="app">
+<header>
+  <div class="badge"><span class="dot"></span><div>Assistente IA<div class="mode" id="mode">Omni · BR +55 · global</div></div></div>
+  <div><button id="install">Instalar app</button><button class="ibtn" id="theme" aria-label="Tema">◐</button></div>
+</header>
+<div id="feed"></div>
+<div id="menu"></div>
+<div id="bar">
+  <button class="ibtn" id="att" aria-label="Anexar">📎</button>
+  <input type="file" id="file" accept=".pdf,.txt,.md" hidden>
+  <textarea id="in" rows="1" placeholder="Mensagem ou / para comandos"></textarea>
+  <button class="ibtn" id="mic" aria-label="Voz">🎤</button>
+  <button id="send" aria-label="Enviar">↑</button>
+</div>
+</div>
+<div id="modal"><div class="box" id="mbox"></div></div>
+<script src="app.js"></script>
+</body>
+</html>
